@@ -1,0 +1,2 @@
+No Gradle wrapper JAR is bundled in this starter archive. Use Gradle 9.7.1 and JDK 25 as specified in README.md.
+This environment currently has Java 21 and no Gradle executable, so no JAR was built or runtime-tested here.

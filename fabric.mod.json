@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "hugosmp_money_tracker",
+  "version": "${version}",
+  "name": "HugoSMP Money Tracker",
+  "description": "Client-side tracker for HugoSMP money log messages.",
+  "authors": ["OpenAI"],
+  "environment": "client",
+  "entrypoints": { "client": ["de.hugosmp.tracker.HugoMoneyTracker"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
